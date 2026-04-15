@@ -1,0 +1,213 @@
+/* Theme tokens imported from themes.css */
+:root {
+    --glass-blur: 16px;
+    --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--bg-color);
+    color: var(--primary-text);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Background Animated Blobs for Dynamic Feel */
+.background-elements {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    animation: float 20s infinite ease-in-out;
+}
+
+.blob-1 {
+    width: 400px;
+    height: 400px;
+    background: var(--accent-light-blue);
+    opacity: 0.15;
+    top: -100px;
+    left: -100px;
+}
+
+.blob-2 {
+    width: 350px;
+    height: 350px;
+    background: var(--accent-blue);
+    opacity: 0.15;
+    bottom: -50px;
+    right: -100px;
+    animation-direction: reverse;
+    animation-duration: 25s;
+}
+
+@keyframes float {
+    0% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(30px, -50px) scale(1.1); }
+    66% { transform: translate(-20px, 20px) scale(0.9); }
+    100% { transform: translate(0, 0) scale(1); }
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 2rem;
+    z-index: 10;
+}
+
+/* Profile Header */
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.avatar-container {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(135deg, var(--accent-light-blue), #ffffff);
+    box-shadow: 0 8px 20px rgba(0, 102, 255, 0.15);
+    margin-bottom: 1.25rem;
+}
+
+.avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ffffff;
+}
+
+.name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em;
+}
+
+.bio {
+    font-size: 0.95rem;
+    color: var(--secondary-text);
+    line-height: 1.5;
+}
+
+/* Links Container */
+.links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Glassmorphism Link Cards */
+.link-card {
+    display: flex;
+    align-items: center;
+    padding: 1rem 1.25rem;
+    background: var(--card-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    text-decoration: none;
+    color: var(--primary-text);
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.link-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.8), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.5s ease;
+}
+
+.link-card:hover {
+    transform: translateY(-4px);
+    background: var(--hover-bg);
+    box-shadow: 0 15px 35px rgba(0, 102, 255, 0.12);
+    color: var(--accent-blue);
+}
+
+.link-card:hover::before {
+    transform: translateX(100%);
+}
+
+.link-card:active {
+    transform: translateY(-1px);
+}
+
+/* Icons */
+.icon-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(0, 102, 255, 0.05);
+    border-radius: 10px;
+    margin-right: 1rem;
+    color: var(--accent-blue);
+    transition: all 0.3s ease;
+}
+
+.link-card:hover .icon-wrap {
+    background-color: var(--accent-blue);
+    color: #ffffff;
+}
+
+.link-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+/* Footer */
+.footer {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.analytics-link {
+    font-size: 0.85rem;
+    color: var(--secondary-text);
+    text-decoration: none;
+    font-weight: 500;
+    opacity: 0.7;
+    transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.analytics-link:hover {
+    opacity: 1;
+    color: var(--accent-blue);
+    text-decoration: underline;
+}

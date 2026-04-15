@@ -1,0 +1,81 @@
+/* Global Theme Engine */
+:root,
+[data-theme="frost"] {
+    --bg-color: #F4F7FB;
+    --sidebar-bg: #FFFFFF;
+    --card-bg: rgba(255, 255, 255, 0.65);
+    --card-border: rgba(255, 255, 255, 0.9);
+    --text-primary: #1a2b4c;
+    --text-secondary: #4a5c7c;
+    --border-color: #E6E6E6;
+    --accent-blue: #0066FF;
+    --accent-light-blue: #4da6ff;
+    --green-accent: #00a859;
+    --hover-bg: rgba(0, 102, 255, 0.05);
+    --hero-gradient: linear-gradient(135deg, #FFFFFF 0%, #E6F0FF 100%);
+    --card-shadow: 0 10px 30px rgba(31, 56, 100, 0.08);
+}
+
+[data-theme="obsidian"] {
+    --bg-color: #0A0A0A;
+    --sidebar-bg: #121212;
+    --card-bg: rgba(30, 30, 30, 0.65);
+    --card-border: rgba(255, 255, 255, 0.05);
+    --text-primary: #FFFFFF;
+    --text-secondary: #A3A3A3;
+    --border-color: #2A2A2A;
+    --accent-blue: #FFFFFF;
+    --accent-light-blue: #525252;
+    --green-accent: #00a859;
+    --hover-bg: rgba(255, 255, 255, 0.1);
+    --hero-gradient: linear-gradient(135deg, #1F1F1F 0%, #0A0A0A 100%);
+    --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
+[data-theme="emerald"] {
+    --bg-color: #064E3B;
+    --sidebar-bg: #022C22;
+    --card-bg: rgba(6, 95, 70, 0.65);
+    --card-border: rgba(16, 185, 129, 0.2);
+    --text-primary: #ECFDF5;
+    --text-secondary: #6EE7B7;
+    --border-color: #065F46;
+    --accent-blue: #10B981;
+    --accent-light-blue: #34D399;
+    --green-accent: #10B981;
+    --hover-bg: rgba(16, 185, 129, 0.15);
+    --hero-gradient: linear-gradient(135deg, #065F46 0%, #022C22 100%);
+    --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="amethyst"] {
+    --bg-color: #1E1B4B;
+    --sidebar-bg: #17153B;
+    --card-bg: rgba(46, 16, 101, 0.4);
+    --card-border: rgba(139, 92, 246, 0.2);
+    --text-primary: #F5F3FF;
+    --text-secondary: #A78BFA;
+    --border-color: #2E1065;
+    --accent-blue: #8B5CF6;
+    --accent-light-blue: #6D28D9;
+    --green-accent: #10B981;
+    --hover-bg: rgba(139, 92, 246, 0.15);
+    --hero-gradient: linear-gradient(135deg, #4C1D95 0%, #17153B 100%);
+    --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="rose"] {
+    --bg-color: #FFF1F2;
+    --sidebar-bg: #FFFFFF;
+    --card-bg: rgba(255, 255, 255, 0.8);
+    --card-border: rgba(255, 255, 255, 1);
+    --text-primary: #4C0519;
+    --text-secondary: #9F1239;
+    --border-color: #FFE4E6;
+    --accent-blue: #F43F5E;
+    --accent-light-blue: #FDA4AF;
+    --green-accent: #059669;
+    --hover-bg: rgba(244, 63, 94, 0.08);
+    --hero-gradient: linear-gradient(135deg, #FFFFFF 0%, #FFE4E6 100%);
+    --card-shadow: 0 10px 30px rgba(159, 18, 57, 0.05);
+}
